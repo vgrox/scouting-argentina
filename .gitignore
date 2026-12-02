@@ -17,6 +17,7 @@
 !/*.js
 !/* - metric ledger.csv
 !/metric-coverage.csv
+!/metric-audit.md
 !/data/
 !/data/**/
 !/data/**/*.json

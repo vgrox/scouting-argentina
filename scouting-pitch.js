@@ -559,8 +559,11 @@ window.createScoutingPitch = (root, D, {esc, fmt, options, roster}) => {
   function openEvidence(id) {
     if (id.startsWith('pos-')) {
       const key = id.slice(4);
-      const sequence = chains.get(key) || [...chains.values()].find(rows => rows[0].pt + '-' + rows[0].pos === key &&
-        rows.some(e => e.p && e.team === e.pt));
+      let sequence = chains.get(key);
+      if (!sequence) {
+        const candidates = [...chains.values()].filter(rows => rows[0].pt + '-' + rows[0].pos === key);
+        sequence = candidates.find(rows => rows.some(e => e.p && e.team === e.pt)) || candidates[0];
+      }
       if (sequence) {
         openPossession(sequence, sequence.find(e => shot(e) && e.team === e.pt) ||
           sequence.find(e => e.p && e.team === e.pt), false);

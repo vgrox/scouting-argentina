@@ -106,7 +106,7 @@
             <li><a href="${matchFolder}/scouting-metrics.csv" download>Download workspace metrics CSV</a></li>
             <li><a href="metric-coverage.csv" download>Download coverage matrix CSV</a></li>
             <li><a href="${encodeURI('Argentina vs ' + away + ' - metric ledger.csv')}" download>Download original metric ledger CSV</a></li>
-            <li><a href="${fixture ? encodeURI(fixture.progress) : 'metric-audit.md'}">Metric audit and rebuild instructions</a></li>
+            <li><a href="metric-audit.md">Metric audit and definitions</a></li>
             <li><a href="https://github.com/hudl/open-data">StatsBomb Open Data documentation ↗</a></li>
           </ul></div>
         </div>
