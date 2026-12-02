@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Match and tournament analysis of Argentina’s 2022 World Cup run.">
+  <title>Scouting Argentina | World Cup 2022</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="summary.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="competition">World Cup 2022</p>
+      <h1>Scouting Argentina</h1>
+      <p>Compare Argentina’s seven matches by score, shots, and expected goals.</p>
+    </header>
+    <section aria-labelledby="overview">
+      <h2 id="overview">Tournament overview</h2>
+      <label for="period">Playing time</label>
+      <select id="period">
+        <option value="all">All playing time</option>
+        <option value="regulation">Regulation</option>
+        <option value="extraTime">Extra time</option>
+      </select>
+      <p id="totals" role="status"></p>
+      <div class="table-wrap">
+        <table>
+          <caption>Argentina’s fixtures</caption>
+          <thead><tr><th scope="col">Opponent</th><th scope="col">Stage</th><th scope="col">Goals</th><th scope="col">Shots</th><th scope="col">xG</th><th scope="col">Shootout</th></tr></thead>
+          <tbody id="fixtures"></tbody>
+        </table>
+      </div>
+      <p>Paired figures show Argentina first. Shootouts are shown separately when they took place.</p>
+      <button type="button" id="export">Download fixture CSV</button>
+    </section>
+    <section aria-labelledby="compare">
+      <h2 id="compare">Compare matches</h2>
+      <div class="controls">
+        <label>First opponent <select id="first"></select></label>
+        <label>Second opponent <select id="second"></select></label>
+        <button type="button" id="swap">Swap matches</button>
+      </div>
+      <div id="comparison" class="comparison" aria-live="polite"></div>
+    </section>
+    <footer>
+      <p class="credit"><img src="assets/statsbomb.png" alt="" width="125"> Data source <a href="https://github.com/hudl/open-data">StatsBomb Open Data</a></p>
+      <p><a href="https://www.fifatrainingcentre.com/en/fwc2022/post-match-summaries/post-match-summary-reports.php">FIFA Training Centre match reports</a></p>
+    </footer>
+    <noscript>Enable JavaScript to view the match tables and compare fixtures.</noscript>
+  </main>
+</body>
+</html>

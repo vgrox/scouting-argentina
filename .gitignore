@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/DATA-SOURCES.md
+!/index.html
+!/styles.css
+!/app.js
+!/summary.js
+!/build-summary.py
+!/assets/
+/assets/*
+!/assets/statsbomb.png
+!/assets/preview.png
