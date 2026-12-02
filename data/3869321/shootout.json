@@ -1,0 +1,175 @@
+{
+  "match": 3869321,
+  "teamOrder": [
+    "Argentina",
+    "Netherlands"
+  ],
+  "kicks": [
+    {
+      "id": "506ef1d2-b8f7-4c3a-b8a6-ccde3026c580",
+      "team": "Netherlands",
+      "player": 3669,
+      "taker": "Virgil van Dijk",
+      "outcome": "Saved",
+      "keeper": "Emiliano Martínez",
+      "keeperEvent": "308ade4c-5ee7-4959-bfcd-a9a06fccc452",
+      "timestamp": "00:00:05.838",
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "256dea09-d28e-452b-81e7-1aaf72ffc7d7",
+      "team": "Argentina",
+      "player": 5503,
+      "taker": "Lionel Messi",
+      "outcome": "Goal",
+      "keeper": "Andries Noppert",
+      "keeperEvent": "bf5191c9-4a65-4882-b2c1-f9fe489a51b2",
+      "timestamp": "00:01:03.055",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "9e0ea28e-8c8b-4409-bd0c-322a2243a80a",
+      "team": "Netherlands",
+      "player": 7745,
+      "taker": "Steven Berghuis",
+      "outcome": "Saved",
+      "keeper": "Emiliano Martínez",
+      "keeperEvent": "0933762f-7e11-4d3f-b886-4fb33a386a1b",
+      "timestamp": "00:01:45.149",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "9ee52d5d-3516-4720-8ad1-72c14f59f0f5",
+      "team": "Argentina",
+      "player": 16308,
+      "taker": "Leandro Paredes",
+      "outcome": "Goal",
+      "keeper": "Andries Noppert",
+      "keeperEvent": "ab27b878-4ad4-4ae7-95f7-e1ce39cc30d5",
+      "timestamp": "00:02:39.449",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "21824c95-b910-490c-9f3d-2b89f189114e",
+      "team": "Netherlands",
+      "player": 7891,
+      "taker": "Teun Koopmeiners",
+      "outcome": "Goal",
+      "keeper": "Emiliano Martínez",
+      "keeperEvent": "27f163e0-fd1b-4d9a-b131-0c1b9a7a4e59",
+      "timestamp": "00:03:31.768",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "40db7b36-6e61-4096-b3fb-4d6501e460e0",
+      "team": "Argentina",
+      "player": 28263,
+      "taker": "Gonzalo Montiel",
+      "outcome": "Goal",
+      "keeper": "Andries Noppert",
+      "keeperEvent": "00252489-07bd-4fdf-b401-a94db7f91589",
+      "timestamp": "00:04:15.087",
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "60f391e2-074e-452e-878c-3f7fa487e97c",
+      "team": "Netherlands",
+      "player": 7829,
+      "taker": "Wout Weghorst",
+      "outcome": "Goal",
+      "keeper": "Emiliano Martínez",
+      "keeperEvent": "918b9e6b-3da6-4fbc-8aeb-b2bc5d103daf",
+      "timestamp": "00:04:59.062",
+      "score": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "af507344-33bf-4736-b45a-0f0684361a10",
+      "team": "Argentina",
+      "player": 38718,
+      "taker": "Enzo Fernandez",
+      "outcome": "Off T",
+      "keeper": "Andries Noppert",
+      "keeperEvent": "e06ce8ef-0d43-482b-b462-445b514fb0e1",
+      "timestamp": "00:06:00.250",
+      "score": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "84485632-c230-49b7-b046-0d18a486d54e",
+      "team": "Netherlands",
+      "player": 20033,
+      "taker": "Luuk de Jong",
+      "outcome": "Goal",
+      "keeper": "Emiliano Martínez",
+      "keeperEvent": "143a1187-b5d2-4908-ab84-3f7b4c797ca3",
+      "timestamp": "00:06:40.285",
+      "score": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "799dfa0e-f471-459a-9dea-b5379e8150a7",
+      "team": "Argentina",
+      "player": 11456,
+      "taker": "Lautaro Martínez",
+      "outcome": "Goal",
+      "keeper": "Andries Noppert",
+      "keeperEvent": "0b597378-7322-4866-ac45-f1a05991a1ea",
+      "timestamp": "00:07:42.063",
+      "score": [
+        4,
+        3
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "2c236b36-cd59-4c5c-852b-27cb36a2969a",
+      "team": "Netherlands",
+      "player": "Denzel Dumfries",
+      "card": "Yellow Card",
+      "timestamp": "00:07:03.284",
+      "minute": "128′"
+    },
+    {
+      "id": "997a360d-9604-4624-94f2-b68001ecb88d",
+      "team": "Netherlands",
+      "player": "Denzel Dumfries",
+      "card": "Second Yellow",
+      "timestamp": "00:07:44.040",
+      "minute": "129′"
+    },
+    {
+      "id": "6aa54cbe-5082-4237-8b28-5d65449de1b5",
+      "team": "Netherlands",
+      "player": "Noa Lang",
+      "card": "Yellow Card",
+      "timestamp": "00:07:44.734",
+      "minute": "129′"
+    }
+  ]
+}

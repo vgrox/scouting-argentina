@@ -1,0 +1,14 @@
+.match-tabs a[href="tournament.html"] { --match-chip:#155e92; }
+.tournament-kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:10px; margin:16px 0; }
+.tournament-kpis p { margin:5px 0 0; }
+.tournament-kpis strong { font-size:1.45rem; }
+.tournament-chart { display:grid; gap:8px; margin:12px 0; }
+.tournament-chart .compare-bar-row { grid-template-columns:minmax(105px,10rem) 1fr minmax(2.5rem,auto); }
+.tournament-legend { display:flex; flex-wrap:wrap; gap:12px; }
+.tournament-map a:focus circle { stroke:#8c263c; stroke-width:1; }
+.tournament-audit td { min-width:5rem; }
+.tournament-audit td:last-child { min-width:14rem; }
+.tournament-evidence li { margin-bottom:.65rem; }
+.tournament-search { margin-block:10px; }
+.tournament-page .scout-controls label > * { min-width:0; max-width:100%; }
+#player-min { width:100%; }

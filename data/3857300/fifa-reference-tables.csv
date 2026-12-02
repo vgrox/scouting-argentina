@@ -1,0 +1,466 @@
+Team,Shirt,Page,Key,Value
+Argentina,23,10,player-line-attempt,4
+Argentina,23,10,player-line-complete,2
+Argentina,23,10,player-line-through,0
+Argentina,23,10,player-line-around,0
+Argentina,23,10,player-line-over,4
+Argentina,3,10,player-line-attempt,6
+Argentina,3,10,player-line-complete,1
+Argentina,3,10,player-line-through,1
+Argentina,3,10,player-line-around,4
+Argentina,3,10,player-line-over,1
+Argentina,5,10,player-line-attempt,9
+Argentina,5,10,player-line-complete,8
+Argentina,5,10,player-line-through,4
+Argentina,5,10,player-line-around,3
+Argentina,5,10,player-line-over,2
+Argentina,7,10,player-line-attempt,34
+Argentina,7,10,player-line-complete,20
+Argentina,7,10,player-line-through,9
+Argentina,7,10,player-line-around,11
+Argentina,7,10,player-line-over,14
+Argentina,10,10,player-line-attempt,15
+Argentina,10,10,player-line-complete,11
+Argentina,10,10,player-line-through,7
+Argentina,10,10,player-line-around,4
+Argentina,10,10,player-line-over,4
+Argentina,11,10,player-line-attempt,11
+Argentina,11,10,player-line-complete,9
+Argentina,11,10,player-line-through,4
+Argentina,11,10,player-line-around,4
+Argentina,11,10,player-line-over,3
+Argentina,13,10,player-line-attempt,8
+Argentina,13,10,player-line-complete,7
+Argentina,13,10,player-line-through,4
+Argentina,13,10,player-line-around,2
+Argentina,13,10,player-line-over,2
+Argentina,17,10,player-line-attempt,3
+Argentina,17,10,player-line-complete,3
+Argentina,17,10,player-line-through,2
+Argentina,17,10,player-line-around,0
+Argentina,17,10,player-line-over,1
+Argentina,19,10,player-line-attempt,9
+Argentina,19,10,player-line-complete,8
+Argentina,19,10,player-line-through,2
+Argentina,19,10,player-line-around,6
+Argentina,19,10,player-line-over,1
+Argentina,22,10,player-line-attempt,0
+Argentina,22,10,player-line-complete,0
+Argentina,22,10,player-line-through,0
+Argentina,22,10,player-line-around,0
+Argentina,22,10,player-line-over,0
+Argentina,26,10,player-line-attempt,19
+Argentina,26,10,player-line-complete,14
+Argentina,26,10,player-line-through,7
+Argentina,26,10,player-line-around,9
+Argentina,26,10,player-line-over,3
+Argentina,8,10,player-line-attempt,4
+Argentina,8,10,player-line-complete,3
+Argentina,8,10,player-line-through,0
+Argentina,8,10,player-line-around,1
+Argentina,8,10,player-line-over,3
+Argentina,9,10,player-line-attempt,1
+Argentina,9,10,player-line-complete,0
+Argentina,9,10,player-line-through,0
+Argentina,9,10,player-line-around,0
+Argentina,9,10,player-line-over,1
+Argentina,24,10,player-line-attempt,10
+Argentina,24,10,player-line-complete,8
+Argentina,24,10,player-line-through,3
+Argentina,24,10,player-line-around,4
+Argentina,24,10,player-line-over,3
+Argentina,25,10,player-line-attempt,4
+Argentina,25,10,player-line-complete,2
+Argentina,25,10,player-line-through,0
+Argentina,25,10,player-line-around,3
+Argentina,25,10,player-line-over,1
+Argentina,23,47,fifa-tackles,0
+Argentina,23,47,fifa-tackle-wins,0
+Argentina,23,47,fifa-blocks,0
+Argentina,23,47,fifa-interceptions,0
+Argentina,23,47,fifa-aerial,0
+Argentina,23,47,fifa-physical-duels,0
+Argentina,23,47,fifa-possession-contests,0
+Argentina,23,47,fifa-clearances,0
+Argentina,23,47,fifa-regains,6
+Argentina,23,47,fifa-interruptions,0
+Argentina,3,47,fifa-tackles,2
+Argentina,3,47,fifa-tackle-wins,1
+Argentina,3,47,fifa-blocks,5
+Argentina,3,47,fifa-interceptions,0
+Argentina,3,47,fifa-aerial,3
+Argentina,3,47,fifa-physical-duels,0
+Argentina,3,47,fifa-possession-contests,5
+Argentina,3,47,fifa-clearances,0
+Argentina,3,47,fifa-regains,4
+Argentina,3,47,fifa-interruptions,2
+Argentina,5,47,fifa-tackles,4
+Argentina,5,47,fifa-tackle-wins,0
+Argentina,5,47,fifa-blocks,4
+Argentina,5,47,fifa-interceptions,0
+Argentina,5,47,fifa-aerial,0
+Argentina,5,47,fifa-physical-duels,0
+Argentina,5,47,fifa-possession-contests,1
+Argentina,5,47,fifa-clearances,2
+Argentina,5,47,fifa-regains,2
+Argentina,5,47,fifa-interruptions,5
+Argentina,7,47,fifa-tackles,2
+Argentina,7,47,fifa-tackle-wins,1
+Argentina,7,47,fifa-blocks,4
+Argentina,7,47,fifa-interceptions,0
+Argentina,7,47,fifa-aerial,0
+Argentina,7,47,fifa-physical-duels,0
+Argentina,7,47,fifa-possession-contests,3
+Argentina,7,47,fifa-clearances,4
+Argentina,7,47,fifa-regains,6
+Argentina,7,47,fifa-interruptions,3
+Argentina,10,47,fifa-tackles,0
+Argentina,10,47,fifa-tackle-wins,0
+Argentina,10,47,fifa-blocks,1
+Argentina,10,47,fifa-interceptions,0
+Argentina,10,47,fifa-aerial,0
+Argentina,10,47,fifa-physical-duels,0
+Argentina,10,47,fifa-possession-contests,1
+Argentina,10,47,fifa-clearances,0
+Argentina,10,47,fifa-regains,0
+Argentina,10,47,fifa-interruptions,1
+Argentina,11,47,fifa-tackles,2
+Argentina,11,47,fifa-tackle-wins,0
+Argentina,11,47,fifa-blocks,1
+Argentina,11,47,fifa-interceptions,0
+Argentina,11,47,fifa-aerial,0
+Argentina,11,47,fifa-physical-duels,1
+Argentina,11,47,fifa-possession-contests,2
+Argentina,11,47,fifa-clearances,0
+Argentina,11,47,fifa-regains,0
+Argentina,11,47,fifa-interruptions,2
+Argentina,13,47,fifa-tackles,1
+Argentina,13,47,fifa-tackle-wins,0
+Argentina,13,47,fifa-blocks,2
+Argentina,13,47,fifa-interceptions,1
+Argentina,13,47,fifa-aerial,3
+Argentina,13,47,fifa-physical-duels,2
+Argentina,13,47,fifa-possession-contests,5
+Argentina,13,47,fifa-clearances,4
+Argentina,13,47,fifa-regains,2
+Argentina,13,47,fifa-interruptions,5
+Argentina,17,47,fifa-tackles,1
+Argentina,17,47,fifa-tackle-wins,0
+Argentina,17,47,fifa-blocks,2
+Argentina,17,47,fifa-interceptions,1
+Argentina,17,47,fifa-aerial,1
+Argentina,17,47,fifa-physical-duels,1
+Argentina,17,47,fifa-possession-contests,3
+Argentina,17,47,fifa-clearances,2
+Argentina,17,47,fifa-regains,3
+Argentina,17,47,fifa-interruptions,5
+Argentina,19,47,fifa-tackles,2
+Argentina,19,47,fifa-tackle-wins,0
+Argentina,19,47,fifa-blocks,0
+Argentina,19,47,fifa-interceptions,0
+Argentina,19,47,fifa-aerial,7
+Argentina,19,47,fifa-physical-duels,0
+Argentina,19,47,fifa-possession-contests,7
+Argentina,19,47,fifa-clearances,8
+Argentina,19,47,fifa-regains,4
+Argentina,19,47,fifa-interruptions,6
+Argentina,22,47,fifa-tackles,2
+Argentina,22,47,fifa-tackle-wins,0
+Argentina,22,47,fifa-blocks,1
+Argentina,22,47,fifa-interceptions,0
+Argentina,22,47,fifa-aerial,2
+Argentina,22,47,fifa-physical-duels,0
+Argentina,22,47,fifa-possession-contests,3
+Argentina,22,47,fifa-clearances,0
+Argentina,22,47,fifa-regains,1
+Argentina,22,47,fifa-interruptions,0
+Argentina,26,47,fifa-tackles,4
+Argentina,26,47,fifa-tackle-wins,1
+Argentina,26,47,fifa-blocks,2
+Argentina,26,47,fifa-interceptions,1
+Argentina,26,47,fifa-aerial,0
+Argentina,26,47,fifa-physical-duels,0
+Argentina,26,47,fifa-possession-contests,0
+Argentina,26,47,fifa-clearances,4
+Argentina,26,47,fifa-regains,3
+Argentina,26,47,fifa-interruptions,4
+Argentina,8,47,fifa-tackles,0
+Argentina,8,47,fifa-tackle-wins,0
+Argentina,8,47,fifa-blocks,2
+Argentina,8,47,fifa-interceptions,0
+Argentina,8,47,fifa-aerial,1
+Argentina,8,47,fifa-physical-duels,0
+Argentina,8,47,fifa-possession-contests,1
+Argentina,8,47,fifa-clearances,3
+Argentina,8,47,fifa-regains,3
+Argentina,8,47,fifa-interruptions,3
+Argentina,9,47,fifa-tackles,1
+Argentina,9,47,fifa-tackle-wins,1
+Argentina,9,47,fifa-blocks,1
+Argentina,9,47,fifa-interceptions,0
+Argentina,9,47,fifa-aerial,1
+Argentina,9,47,fifa-physical-duels,0
+Argentina,9,47,fifa-possession-contests,1
+Argentina,9,47,fifa-clearances,0
+Argentina,9,47,fifa-regains,2
+Argentina,9,47,fifa-interruptions,1
+Argentina,24,47,fifa-tackles,0
+Argentina,24,47,fifa-tackle-wins,0
+Argentina,24,47,fifa-blocks,0
+Argentina,24,47,fifa-interceptions,0
+Argentina,24,47,fifa-aerial,4
+Argentina,24,47,fifa-physical-duels,0
+Argentina,24,47,fifa-possession-contests,5
+Argentina,24,47,fifa-clearances,1
+Argentina,24,47,fifa-regains,1
+Argentina,24,47,fifa-interruptions,1
+Argentina,25,47,fifa-tackles,1
+Argentina,25,47,fifa-tackle-wins,0
+Argentina,25,47,fifa-blocks,0
+Argentina,25,47,fifa-interceptions,0
+Argentina,25,47,fifa-aerial,2
+Argentina,25,47,fifa-physical-duels,0
+Argentina,25,47,fifa-possession-contests,3
+Argentina,25,47,fifa-clearances,0
+Argentina,25,47,fifa-regains,0
+Argentina,25,47,fifa-interruptions,1
+Saudi Arabia,21,11,player-line-attempt,20
+Saudi Arabia,21,11,player-line-complete,9
+Saudi Arabia,21,11,player-line-through,0
+Saudi Arabia,21,11,player-line-around,1
+Saudi Arabia,21,11,player-line-over,19
+Saudi Arabia,5,11,player-line-attempt,8
+Saudi Arabia,5,11,player-line-complete,4
+Saudi Arabia,5,11,player-line-through,1
+Saudi Arabia,5,11,player-line-around,3
+Saudi Arabia,5,11,player-line-over,4
+Saudi Arabia,7,11,player-line-attempt,2
+Saudi Arabia,7,11,player-line-complete,2
+Saudi Arabia,7,11,player-line-through,0
+Saudi Arabia,7,11,player-line-around,1
+Saudi Arabia,7,11,player-line-over,1
+Saudi Arabia,8,11,player-line-attempt,8
+Saudi Arabia,8,11,player-line-complete,7
+Saudi Arabia,8,11,player-line-through,4
+Saudi Arabia,8,11,player-line-around,0
+Saudi Arabia,8,11,player-line-over,4
+Saudi Arabia,9,11,player-line-attempt,2
+Saudi Arabia,9,11,player-line-complete,1
+Saudi Arabia,9,11,player-line-through,0
+Saudi Arabia,9,11,player-line-around,2
+Saudi Arabia,9,11,player-line-over,0
+Saudi Arabia,10,11,player-line-attempt,8
+Saudi Arabia,10,11,player-line-complete,3
+Saudi Arabia,10,11,player-line-through,4
+Saudi Arabia,10,11,player-line-around,2
+Saudi Arabia,10,11,player-line-over,2
+Saudi Arabia,11,11,player-line-attempt,3
+Saudi Arabia,11,11,player-line-complete,1
+Saudi Arabia,11,11,player-line-through,1
+Saudi Arabia,11,11,player-line-around,0
+Saudi Arabia,11,11,player-line-over,2
+Saudi Arabia,12,11,player-line-attempt,10
+Saudi Arabia,12,11,player-line-complete,6
+Saudi Arabia,12,11,player-line-through,2
+Saudi Arabia,12,11,player-line-around,3
+Saudi Arabia,12,11,player-line-over,5
+Saudi Arabia,13,11,player-line-attempt,15
+Saudi Arabia,13,11,player-line-complete,5
+Saudi Arabia,13,11,player-line-through,2
+Saudi Arabia,13,11,player-line-around,4
+Saudi Arabia,13,11,player-line-over,9
+Saudi Arabia,17,11,player-line-attempt,11
+Saudi Arabia,17,11,player-line-complete,6
+Saudi Arabia,17,11,player-line-through,0
+Saudi Arabia,17,11,player-line-around,4
+Saudi Arabia,17,11,player-line-over,7
+Saudi Arabia,23,11,player-line-attempt,14
+Saudi Arabia,23,11,player-line-complete,12
+Saudi Arabia,23,11,player-line-through,6
+Saudi Arabia,23,11,player-line-around,4
+Saudi Arabia,23,11,player-line-over,4
+Saudi Arabia,2,11,player-line-attempt,0
+Saudi Arabia,2,11,player-line-complete,0
+Saudi Arabia,2,11,player-line-through,0
+Saudi Arabia,2,11,player-line-around,0
+Saudi Arabia,2,11,player-line-over,0
+Saudi Arabia,4,11,player-line-attempt,0
+Saudi Arabia,4,11,player-line-complete,0
+Saudi Arabia,4,11,player-line-through,0
+Saudi Arabia,4,11,player-line-around,0
+Saudi Arabia,4,11,player-line-over,0
+Saudi Arabia,6,11,player-line-attempt,0
+Saudi Arabia,6,11,player-line-complete,0
+Saudi Arabia,6,11,player-line-through,0
+Saudi Arabia,6,11,player-line-around,0
+Saudi Arabia,6,11,player-line-over,0
+Saudi Arabia,18,11,player-line-attempt,1
+Saudi Arabia,18,11,player-line-complete,0
+Saudi Arabia,18,11,player-line-through,0
+Saudi Arabia,18,11,player-line-around,1
+Saudi Arabia,18,11,player-line-over,0
+Saudi Arabia,25,11,player-line-attempt,0
+Saudi Arabia,25,11,player-line-complete,0
+Saudi Arabia,25,11,player-line-through,0
+Saudi Arabia,25,11,player-line-around,0
+Saudi Arabia,25,11,player-line-over,0
+Saudi Arabia,21,48,fifa-tackles,0
+Saudi Arabia,21,48,fifa-tackle-wins,0
+Saudi Arabia,21,48,fifa-blocks,0
+Saudi Arabia,21,48,fifa-interceptions,0
+Saudi Arabia,21,48,fifa-aerial,0
+Saudi Arabia,21,48,fifa-physical-duels,0
+Saudi Arabia,21,48,fifa-possession-contests,0
+Saudi Arabia,21,48,fifa-clearances,1
+Saudi Arabia,21,48,fifa-regains,7
+Saudi Arabia,21,48,fifa-interruptions,1
+Saudi Arabia,5,48,fifa-tackles,3
+Saudi Arabia,5,48,fifa-tackle-wins,1
+Saudi Arabia,5,48,fifa-blocks,2
+Saudi Arabia,5,48,fifa-interceptions,0
+Saudi Arabia,5,48,fifa-aerial,1
+Saudi Arabia,5,48,fifa-physical-duels,0
+Saudi Arabia,5,48,fifa-possession-contests,1
+Saudi Arabia,5,48,fifa-clearances,4
+Saudi Arabia,5,48,fifa-regains,2
+Saudi Arabia,5,48,fifa-interruptions,5
+Saudi Arabia,7,48,fifa-tackles,1
+Saudi Arabia,7,48,fifa-tackle-wins,1
+Saudi Arabia,7,48,fifa-blocks,1
+Saudi Arabia,7,48,fifa-interceptions,0
+Saudi Arabia,7,48,fifa-aerial,0
+Saudi Arabia,7,48,fifa-physical-duels,0
+Saudi Arabia,7,48,fifa-possession-contests,0
+Saudi Arabia,7,48,fifa-clearances,0
+Saudi Arabia,7,48,fifa-regains,2
+Saudi Arabia,7,48,fifa-interruptions,0
+Saudi Arabia,8,48,fifa-tackles,7
+Saudi Arabia,8,48,fifa-tackle-wins,0
+Saudi Arabia,8,48,fifa-blocks,4
+Saudi Arabia,8,48,fifa-interceptions,0
+Saudi Arabia,8,48,fifa-aerial,1
+Saudi Arabia,8,48,fifa-physical-duels,0
+Saudi Arabia,8,48,fifa-possession-contests,3
+Saudi Arabia,8,48,fifa-clearances,5
+Saudi Arabia,8,48,fifa-regains,3
+Saudi Arabia,8,48,fifa-interruptions,5
+Saudi Arabia,9,48,fifa-tackles,1
+Saudi Arabia,9,48,fifa-tackle-wins,0
+Saudi Arabia,9,48,fifa-blocks,2
+Saudi Arabia,9,48,fifa-interceptions,0
+Saudi Arabia,9,48,fifa-aerial,2
+Saudi Arabia,9,48,fifa-physical-duels,0
+Saudi Arabia,9,48,fifa-possession-contests,3
+Saudi Arabia,9,48,fifa-clearances,4
+Saudi Arabia,9,48,fifa-regains,3
+Saudi Arabia,9,48,fifa-interruptions,2
+Saudi Arabia,10,48,fifa-tackles,3
+Saudi Arabia,10,48,fifa-tackle-wins,0
+Saudi Arabia,10,48,fifa-blocks,3
+Saudi Arabia,10,48,fifa-interceptions,0
+Saudi Arabia,10,48,fifa-aerial,0
+Saudi Arabia,10,48,fifa-physical-duels,0
+Saudi Arabia,10,48,fifa-possession-contests,0
+Saudi Arabia,10,48,fifa-clearances,1
+Saudi Arabia,10,48,fifa-regains,1
+Saudi Arabia,10,48,fifa-interruptions,3
+Saudi Arabia,11,48,fifa-tackles,6
+Saudi Arabia,11,48,fifa-tackle-wins,2
+Saudi Arabia,11,48,fifa-blocks,1
+Saudi Arabia,11,48,fifa-interceptions,1
+Saudi Arabia,11,48,fifa-aerial,2
+Saudi Arabia,11,48,fifa-physical-duels,1
+Saudi Arabia,11,48,fifa-possession-contests,4
+Saudi Arabia,11,48,fifa-clearances,0
+Saudi Arabia,11,48,fifa-regains,5
+Saudi Arabia,11,48,fifa-interruptions,1
+Saudi Arabia,12,48,fifa-tackles,7
+Saudi Arabia,12,48,fifa-tackle-wins,0
+Saudi Arabia,12,48,fifa-blocks,3
+Saudi Arabia,12,48,fifa-interceptions,1
+Saudi Arabia,12,48,fifa-aerial,0
+Saudi Arabia,12,48,fifa-physical-duels,0
+Saudi Arabia,12,48,fifa-possession-contests,0
+Saudi Arabia,12,48,fifa-clearances,5
+Saudi Arabia,12,48,fifa-regains,4
+Saudi Arabia,12,48,fifa-interruptions,4
+Saudi Arabia,13,48,fifa-tackles,5
+Saudi Arabia,13,48,fifa-tackle-wins,1
+Saudi Arabia,13,48,fifa-blocks,3
+Saudi Arabia,13,48,fifa-interceptions,3
+Saudi Arabia,13,48,fifa-aerial,0
+Saudi Arabia,13,48,fifa-physical-duels,1
+Saudi Arabia,13,48,fifa-possession-contests,1
+Saudi Arabia,13,48,fifa-clearances,9
+Saudi Arabia,13,48,fifa-regains,6
+Saudi Arabia,13,48,fifa-interruptions,2
+Saudi Arabia,17,48,fifa-tackles,4
+Saudi Arabia,17,48,fifa-tackle-wins,1
+Saudi Arabia,17,48,fifa-blocks,6
+Saudi Arabia,17,48,fifa-interceptions,2
+Saudi Arabia,17,48,fifa-aerial,2
+Saudi Arabia,17,48,fifa-physical-duels,0
+Saudi Arabia,17,48,fifa-possession-contests,2
+Saudi Arabia,17,48,fifa-clearances,6
+Saudi Arabia,17,48,fifa-regains,6
+Saudi Arabia,17,48,fifa-interruptions,9
+Saudi Arabia,23,48,fifa-tackles,3
+Saudi Arabia,23,48,fifa-tackle-wins,0
+Saudi Arabia,23,48,fifa-blocks,3
+Saudi Arabia,23,48,fifa-interceptions,0
+Saudi Arabia,23,48,fifa-aerial,1
+Saudi Arabia,23,48,fifa-physical-duels,0
+Saudi Arabia,23,48,fifa-possession-contests,2
+Saudi Arabia,23,48,fifa-clearances,2
+Saudi Arabia,23,48,fifa-regains,1
+Saudi Arabia,23,48,fifa-interruptions,5
+Saudi Arabia,2,48,fifa-tackles,0
+Saudi Arabia,2,48,fifa-tackle-wins,0
+Saudi Arabia,2,48,fifa-blocks,0
+Saudi Arabia,2,48,fifa-interceptions,0
+Saudi Arabia,2,48,fifa-aerial,0
+Saudi Arabia,2,48,fifa-physical-duels,0
+Saudi Arabia,2,48,fifa-possession-contests,0
+Saudi Arabia,2,48,fifa-clearances,2
+Saudi Arabia,2,48,fifa-regains,0
+Saudi Arabia,2,48,fifa-interruptions,1
+Saudi Arabia,4,48,fifa-tackles,0
+Saudi Arabia,4,48,fifa-tackle-wins,0
+Saudi Arabia,4,48,fifa-blocks,0
+Saudi Arabia,4,48,fifa-interceptions,0
+Saudi Arabia,4,48,fifa-aerial,0
+Saudi Arabia,4,48,fifa-physical-duels,0
+Saudi Arabia,4,48,fifa-possession-contests,0
+Saudi Arabia,4,48,fifa-clearances,1
+Saudi Arabia,4,48,fifa-regains,0
+Saudi Arabia,4,48,fifa-interruptions,1
+Saudi Arabia,6,48,fifa-tackles,0
+Saudi Arabia,6,48,fifa-tackle-wins,0
+Saudi Arabia,6,48,fifa-blocks,1
+Saudi Arabia,6,48,fifa-interceptions,0
+Saudi Arabia,6,48,fifa-aerial,1
+Saudi Arabia,6,48,fifa-physical-duels,0
+Saudi Arabia,6,48,fifa-possession-contests,1
+Saudi Arabia,6,48,fifa-clearances,3
+Saudi Arabia,6,48,fifa-regains,1
+Saudi Arabia,6,48,fifa-interruptions,3
+Saudi Arabia,18,48,fifa-tackles,0
+Saudi Arabia,18,48,fifa-tackle-wins,0
+Saudi Arabia,18,48,fifa-blocks,2
+Saudi Arabia,18,48,fifa-interceptions,0
+Saudi Arabia,18,48,fifa-aerial,0
+Saudi Arabia,18,48,fifa-physical-duels,0
+Saudi Arabia,18,48,fifa-possession-contests,0
+Saudi Arabia,18,48,fifa-clearances,0
+Saudi Arabia,18,48,fifa-regains,1
+Saudi Arabia,18,48,fifa-interruptions,1
+Saudi Arabia,25,48,fifa-tackles,3
+Saudi Arabia,25,48,fifa-tackle-wins,0
+Saudi Arabia,25,48,fifa-blocks,1
+Saudi Arabia,25,48,fifa-interceptions,0
+Saudi Arabia,25,48,fifa-aerial,0
+Saudi Arabia,25,48,fifa-physical-duels,0
+Saudi Arabia,25,48,fifa-possession-contests,1
+Saudi Arabia,25,48,fifa-clearances,1
+Saudi Arabia,25,48,fifa-regains,0
+Saudi Arabia,25,48,fifa-interruptions,2

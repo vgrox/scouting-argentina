@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare Matches · Scouting Argentina</title>
+<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="mexico.css">
+<link rel="stylesheet" href="fixture.css">
+<link rel="stylesheet" href="compare.css">
+<script defer src="data/compare.js"></script>
+<script defer src="comparison-model.js"></script>
+<script defer src="comparison-evidence.js"></script>
+<script defer src="compare.js"></script>
+</head>
+<body class="scout-enabled compare-page">
+<main>
+  <header class="scout-hero">
+    <div class="scout-brand"><span class="scout-brand-mark" aria-hidden="true"></span><span>Scouting Argentina</span><span class="scout-brand-meta">World Cup 2022</span></div>
+    <h1>Compare Matches</h1>
+  </header>
+  <nav class="post-nav" aria-label="Portal navigation">
+    <div class="match-tabs" id="compare-fixtures"><a href="compare.html" aria-current="page">Compare Matches</a><a href="tournament.html">Tournament Overview</a></div>
+    <div class="scout-nav" id="compare-tabs" aria-label="Comparison sections">
+      <a href="#overview" data-section="overview">Overview</a>
+      <a href="#attack" data-section="attack">Attack &amp; Build-up</a>
+      <a href="#defending" data-section="defending">Defending &amp; Transitions</a>
+      <a href="#restarts" data-section="restarts">Restarts &amp; Box Defending</a>
+      <a href="#players" data-section="players">Players &amp; Changes</a>
+      <a href="#evidence" data-section="evidence">Evidence &amp; Data</a>
+    </div>
+  </nav>
+  <section class="scout-panel" aria-label="Comparison controls">
+    <form id="compare-controls" class="scout-controls" action="compare.html" method="get">
+      <label>Match A<select name="a"></select></label>
+      <label>Match B<select name="b"></select></label>
+      <button id="compare-swap" type="button">Swap A and B</button>
+      <label>Period<select name="period"><option value="regulation">Regulation</option><option value="extra">Extra time</option><option value="full">Full match excluding shootout</option></select></label>
+      <label>Phase<select name="phase"><option value="all">All phases</option><option>Open play</option><option>Restart origin</option><option>Penalty</option></select></label>
+      <label>Argentina score state<select name="state"><option value="all">All score states</option><option>Level</option><option>Ahead</option><option>Behind</option></select></label>
+      <label>Argentina player<select name="player"></select></label>
+      <button type="submit">Apply Filters</button>
+    </form>
+    <p class="scout-note">Period, phase and score state filter event figures and maps. Sequence rates use the state and phase at their stated anchor. The player selection filters the player profile only. Match facts, FIFA figures and reviewed examples retain their own scope.</p>
+    <p id="compare-status" role="status" class="scout-note"></p>
+    <div class="compare-grid" id="compare-context"></div>
+  </section>
+  <div class="scout-workspace" id="compare-content"></div>
+  <noscript>Enable JavaScript to select and compare matches.</noscript>
+</main>
+</body>
+</html>

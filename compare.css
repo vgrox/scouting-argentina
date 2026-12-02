@@ -1,0 +1,33 @@
+.compare-page { --scout-accent:#155e92; --scout-deep:#0c304c; --scout-glow:#1b5075; }
+.compare-page .scout-hero h1 { margin:22px 0 2px; letter-spacing:-.05em; font-size:clamp(2rem,5vw,3.6rem); line-height:1.05; }
+.compare-page .scout-brand { margin:0; }
+.compare-page .match-tabs a[href="compare.html"],.match-tabs a[href="compare.html"] { --match-chip:#155e92; }
+.compare-page .post-nav { margin-bottom:12px; position:static; }
+.compare-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:14px 0; }
+.compare-card { background:var(--scout-tint); border:1px solid var(--line); border-radius:12px; padding:clamp(10px,2vw,18px); min-width:0; }
+.compare-card > :last-child { margin-bottom:0; }
+.compare-context-label { margin:0 0 5px; font-size:.84rem; color:var(--muted); font-weight:700; }
+.compare-score { display:inline-block; font-size:1.6rem; margin:8px 0 3px; line-height:1.1; }
+.compare-page .table-wrap { margin:12px 0 18px; overflow-x:auto; }
+.compare-page th,.compare-page td { vertical-align:top; }
+.compare-page td small { display:block; color:var(--muted); }
+.compare-page figure { margin:10px 0 0; }
+.compare-page figure svg { display:block; width:100%; height:auto; }
+.compare-page svg a:hover > :last-child,.compare-page svg a:focus > :last-child { stroke:#a33845; stroke-width:1.1; }
+.compare-page details { margin:12px 0; }
+.compare-bars { display:grid; gap:5px; }
+.compare-bar-row { display:grid; grid-template-columns:4.7rem 1fr 2.1rem; align-items:center; gap:7px; font-size:.84rem; }
+.compare-bar-track { border-radius:6px; min-height:8px; background:var(--line); overflow:hidden; }
+.compare-bar { display:block; width:var(--width); height:8px; background:var(--scout-accent); }
+.compare-page .compare-figures h3 { margin-top:12px; }
+.compare-page .compare-profile dl { display:grid; grid-template-columns:1fr auto; gap:6px; }
+.compare-profile dd { margin:0; }
+.compare-page .compare-grid .table-wrap { margin-bottom:0; }
+.compare-page .compare-evidence-list { padding-left:19px; }
+.compare-page .compare-evidence-list li { margin:6px 0; }
+@media (max-width:720px) {
+  .compare-grid { grid-template-columns:1fr; }
+  .compare-page .scout-controls > label { flex:1 1 42%; }
+  .compare-page .scout-controls select { width:100%; }
+  .compare-overview th,.compare-overview td { padding:6px; font-size:.82rem; }
+}

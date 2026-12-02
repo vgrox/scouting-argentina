@@ -1,0 +1,36 @@
+.mx-controls { display:flex; flex-wrap:wrap; align-items:end; gap:.8rem; margin:0 0 1rem; }
+.mx-controls label { display:grid; gap:4px; font-weight:650; }
+.mx-controls select, .mx-controls input, .mx-controls button, .mx-button {
+  color:var(--ink); font:inherit; background:#f3f7f9; border:1px solid #a9bdc9; border-radius:6px; padding:6px 9px;
+}
+.mx-controls input, .mx-controls select { max-width:min(100%, 18rem); }
+.mx-controls button, .mx-button, .mx-table-button { cursor:pointer; }
+.mx-table-button { padding:0; border:0; color:#18557c; text-decoration:underline; background:transparent; font:inherit; }
+.mx-columns { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:1rem; align-items:start; }
+.mx-card { border:1px solid var(--line); border-radius:8px; padding:12px; min-width:0; }
+.mx-card h3, .mx-card h4 { margin:0 0 8px; }
+.mx-scroll { max-height:31rem; overflow:auto; }
+.mx-scroll thead { position:sticky; top:0; z-index:1; }
+.mx-score { font-variant-numeric:tabular-nums; white-space:nowrap; }
+.mx-pitch { width:100%; display:block; max-height:550px; background:#f3f8f4; border-radius:8px; }
+.mx-chart { width:100%; display:block; max-height:330px; }
+.mx-mark { cursor:pointer; }
+.mx-mark:focus { outline:none; }
+.mx-mark:focus circle, .mx-mark:hover circle, .mx-mark:focus rect, .mx-mark:hover rect {
+  stroke:#10212d; stroke-width:1.3; opacity:1;
+}
+.mx-metadata { display:grid; grid-template-columns:auto minmax(0,1fr); gap:4px 12px; margin:8px 0; }
+.mx-metadata dt { font-weight:650; }
+.mx-metadata dd { margin:0; overflow-wrap:anywhere; }
+.mx-rosters { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.mx-details { margin-top:1rem; }
+.mx-track { font-size:.82rem; }
+@media (max-width:760px) {
+  .mx-columns,.mx-rosters { grid-template-columns:1fr; }
+  .mx-controls select { max-width:calc(100vw - 60px); }
+}
+.mx-controls[hidden] { display:none; }
+.mx-stage-index ol { columns:2; column-gap:2.5rem; padding-left:1.7rem; }
+.mx-stage-index li { break-inside:avoid; }
+#mx-finish-plane a:focus circle, #mx-finish-plane a:hover circle { stroke:#10212d; stroke-width:2; }
+@media (max-width:760px) { .mx-stage-index ol { columns:1; } }

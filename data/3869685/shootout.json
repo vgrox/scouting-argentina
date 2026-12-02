@@ -1,0 +1,131 @@
+{
+  "match": 3869685,
+  "teamOrder": [
+    "Argentina",
+    "France"
+  ],
+  "kicks": [
+    {
+      "id": "d0f76056-0d67-4aae-b44a-83bef0b1cf27",
+      "team": "France",
+      "player": 3009,
+      "taker": "Kylian Mbappé",
+      "outcome": "Goal",
+      "keeper": "Emiliano Martínez",
+      "keeperEvent": "a78b2f33-2a71-4455-8590-0beab022c230",
+      "timestamp": "00:00:13.386",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "2a15edb5-2a54-41d5-afe9-87e447389b18",
+      "team": "Argentina",
+      "player": 5503,
+      "taker": "Lionel Messi",
+      "outcome": "Goal",
+      "keeper": "Hugo Lloris",
+      "keeperEvent": "571f2328-3a11-4aa6-b344-0f281668a2e7",
+      "timestamp": "00:01:02.191",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "97439112-dfb5-4bd5-9967-554095296096",
+      "team": "France",
+      "player": 8217,
+      "taker": "Kingsley Coman",
+      "outcome": "Saved",
+      "keeper": "Emiliano Martínez",
+      "keeperEvent": "5afb9130-42c7-42bf-8b99-c3a491e886b2",
+      "timestamp": "00:01:42.023",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "50dcde1a-faa3-4eec-a0cd-3f09a7cf763a",
+      "team": "Argentina",
+      "player": 5743,
+      "taker": "Paulo Dybala",
+      "outcome": "Goal",
+      "keeper": "Hugo Lloris",
+      "keeperEvent": "d6c9beb1-073a-4ed5-a07d-b2d032ed7229",
+      "timestamp": "00:02:27.184",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "54e27ba9-b9ae-44a3-ac8d-fc91e76a1b91",
+      "team": "France",
+      "player": 10481,
+      "taker": "Aurélien Tchouaméni",
+      "outcome": "Off T",
+      "keeper": "Emiliano Martínez",
+      "keeperEvent": "9e63fca2-451b-42c5-a48b-ab15dfc97a78",
+      "timestamp": "00:03:29.289",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "bcc6d4ae-f71c-4566-bf2d-c12f910eb526",
+      "team": "Argentina",
+      "player": 16308,
+      "taker": "Leandro Paredes",
+      "outcome": "Goal",
+      "keeper": "Hugo Lloris",
+      "keeperEvent": "18368163-57c7-4e9f-a4c2-c1c884a0d696",
+      "timestamp": "00:04:16.722",
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "59ebe83e-616a-4288-89fd-a0246b53d48f",
+      "team": "France",
+      "player": 22097,
+      "taker": "Randal Kolo Muani",
+      "outcome": "Goal",
+      "keeper": "Emiliano Martínez",
+      "keeperEvent": "071e5f12-a2c3-455d-8129-2b14cb81fad8",
+      "timestamp": "00:05:09.782",
+      "score": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "66eaf262-999f-4953-a924-f1b596de4dbf",
+      "team": "Argentina",
+      "player": 28263,
+      "taker": "Gonzalo Montiel",
+      "outcome": "Goal",
+      "keeper": "Hugo Lloris",
+      "keeperEvent": "14d51627-1f8e-42ec-bf97-74f1f22c5e40",
+      "timestamp": "00:05:57.883",
+      "score": [
+        4,
+        2
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "ad6e8237-8cb9-44f4-b9fb-356f066f3b2b",
+      "team": "Argentina",
+      "player": "Emiliano Martínez",
+      "card": "Yellow Card",
+      "timestamp": "00:04:57.514",
+      "minute": "—"
+    }
+  ]
+}
